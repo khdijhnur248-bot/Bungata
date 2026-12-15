@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bungata — Galeri Botani Digital Bunga Kita Sulawesi Selatan</title>
+<meta name="description" content="Bungata (Bunga Kita) — Galeri botani digital interaktif yang memperkenalkan bunga dan tanaman khas Kota Makassar dan Sulawesi Selatan.">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<div class="batik-bg"></div>
+<div class="batik-pattern"></div>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="container nav">
+    <a href="#beranda" class="brand">
+      <svg class="brand-mark" viewBox="0 0 44 44" fill="none">
+        <circle cx="22" cy="22" r="20" fill="#1B2A4E"/>
+        <g stroke="#F7C325" stroke-width="1.6" fill="none">
+          <path d="M22 8c3 5 6 7 0 13-6-6-3-8 0-13z" fill="#E63E7A"/>
+          <path d="M22 36c-3-5-6-7 0-13 6 6 3 8 0 13z" fill="#F2731C"/>
+          <path d="M8 22c5-3 7-6 13 0-6 6-8 3-13 0z" fill="#9CCB6E"/>
+          <path d="M36 22c-5 3-7 6-13 0 6-6 8-3 13 0z" fill="#3FB6A8"/>
+          <circle cx="22" cy="22" r="3" fill="#F7C325"/>
+        </g>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Bungata</span>
+        <span class="brand-tag">Bunga Kita</span>
+      </span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#galeri">Galeri</a></li>
+      <li><a href="#budaya">Budaya</a></li>
+      <li><a href="#edukasi">Edukasi</a></li>
+      <li><a href="#galeri" class="nav-cta">Jelajahi Bunga</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero section" id="beranda">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Galeri Botani Digital</span>
+        <h1>Bunga Kita, <span class="accent">Sulawesi</span><br>Selatan dalam <span class="accent-2">Riak Warna</span></h1>
+        <p class="hero-lead">Selamat datang di <strong>Bungata</strong> — katalog digital interaktif yang merayakan kekayaan bunga dan tanaman khas Kota Makassar serta Sulawesi Selatan. Jelajahi keindahan, makna budaya, dan kisah di balik setiap kuntum.</p>
+        <div class="hero-actions">
+          <a href="#galeri" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>
+            Mulai Menjelajah
+          </a>
+          <a href="#tentang" class="btn btn-ghost">Pelajari Cerita Kami</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="num">12+</div><div class="lbl">Spesies Bunga</div></div>
+          <div class="hero-stat"><div class="num">6</div><div class="lbl">Kelompok Botani</div></div>
+          <div class="hero-stat"><div class="num">∞</div><div class="lbl">Cerita Budaya</div></div>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <svg class="deco-float tl" viewBox="0 0 120 120" fill="none">
+          <g stroke="#1F5132" stroke-width="1.6">
+            <path d="M60 20c10 14 22 20 0 36-22-16-10-22 0-36z" fill="#9CCB6E" fill-opacity=".6"/>
+            <path d="M60 56v40" /><path d="M50 80c5-3 12-3 20 0"/>
+            <circle cx="60" cy="20" r="3" fill="#F7C325"/>
+          </g>
+        </svg>
+        <div class="hero-art-frame">
+          <div class="hero-flower-card" id="heroFlower">
+            <!-- Featured flower SVG injected by JS -->
+          </div>
+        </div>
+        <div class="hero-badge"><span class="dot"></span> Bunga Pilihan Bulan Ini</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about section" id="tentang">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-art reveal">
+        <!-- Botanical line art composition -->
+        <svg viewBox="0 0 400 400" fill="none">
+          <g stroke="#1F5132" stroke-width="1.6" fill="none">
+            <!-- main vine -->
+            <path d="M200 380 C 200 320, 160 280, 200 220 C 240 160, 180 120, 210 60" stroke-width="2"/>
+            <!-- leaves on vine -->
+            <path d="M200 320 C 170 310, 150 320, 145 340 C 175 345, 195 335, 200 320z" fill="#9CCB6E" fill-opacity=".5"/>
+            <path d="M205 280 C 235 270, 255 280, 260 300 C 230 305, 210 295, 205 280z" fill="#3E8E5E" fill-opacity=".5"/>
+            <path d="M200 220 C 170 210, 150 220, 145 240 C 175 245, 195 235, 200 220z" fill="#9CCB6E" fill-opacity=".5"/>
+            <path d="M205 170 C 235 160, 255 170, 260 190 C 230 195, 210 185, 205 170z" fill="#3E8E5E" fill-opacity=".5"/>
+            <!-- top flower -->
+            <g transform="translate(210 60)">
+              <g fill="#E63E7A" fill-opacity=".75">
+                <ellipse cx="0" cy="-22" rx="9" ry="20"/>
+                <ellipse cx="0" cy="-22" rx="9" ry="20" transform="rotate(45)"/>
+                <ellipse cx="0" cy="-22" rx="9" ry="20" transform="rotate(90)"/>
+                <ellipse cx="0" cy="-22" rx="9" ry="20" transform="rotate(135)"/>
+                <ellipse cx="0" cy="-22" rx="9" ry="20" transform="rotate(180)"/>
+                <ellipse cx="0" cy="-22" rx="9" ry="20" transform="rotate(225)"/>
+                <ellipse cx="0" cy="-22" rx="9" ry="20" transform="rotate(270)"/>
+                <ellipse cx="0" cy="-22" rx="9" ry="20" transform="rotate(315)"/>
+              </g>
+              <circle cx="0" cy="0" r="10" fill="#F7C325"/>
+              <circle cx="0" cy="0" r="5" fill="#F2731C"/>
+            </g>
+            <!-- side bud -->
+            <g transform="translate(150 150)">
+              <path d="M0 0 C -8 -12, -8 -22, 0 -30 C 8 -22, 8 -12, 0 0z" fill="#F2731C" fill-opacity=".6"/>
+              <path d="M0 -8 L0 -28" stroke="#1F5132"/>
+            </g>
+            <!-- side flower small -->
+            <g transform="translate(255 250)">
+              <g fill="#F7C325" fill-opacity=".7">
+                <circle cx="0" cy="-10" r="7"/>
+                <circle cx="9" cy="-3" r="7"/>
+                <circle cx="6" cy="9" r="7"/>
+                <circle cx="-6" cy="9" r="7"/>
+                <circle cx="-9" cy="-3" r="7"/>
+              </g>
+              <circle cx="0" cy="0" r="5" fill="#1B2A4E"/>
+            </g>
+            <!-- decorative dots -->
+            <circle cx="80" cy="100" r="3" fill="#E63E7A"/>
+            <circle cx="330" cy="80" r="3" fill="#F2731C"/>
+            <circle cx="340" cy="300" r="3" fill="#3FB6A8"/>
+            <circle cx="70" cy="320" r="3" fill="#F7C325"/>
+          </g>
+        </svg>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">Tentang Bungata</span>
+        <h2 class="section-title">Galeri yang <em>merayakan</em> kekayaan botani Sulsel</h2>
+        <p class="section-sub">Bungata bukan sekadar katalog bunga. Ini adalah ruang digital tempat fotografi botani, pengetahuan etnobotani, dan warisan budaya Sulawesi Selatan bertemu dalam satu pengalaman visual yang hangat dan artistik.</p>
+        <div class="about-pillars">
+          <div class="pillar"><h4>Visual First</h4><p>Fotografi & ilustrasi bunga menjadi daya tarik utama, dengan informasi pendukung yang rapi.</p></div>
+          <div class="pillar"><h4>Akar Budaya</h4><p>Setiap bunga dihubungkan dengan tradisi, ritual, dan kearifan lokal masyarakat Sulsel.</p></div>
+          <div class="pillar"><h4>Edukatif</h4><p>Nama lokal, nama ilmiah, habitat, dan penyebaran disajikan untuk pelajar dan peneliti.</p></div>
+          <div class="pillar"><h4>Interaktif</h4><p>Filter, pencarian, dan halaman detail membuat penjelajahan terasa seperti membuka album.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section" id="galeri">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="eyebrow">Koleksi Bunga</span>
+      <h2 class="section-title">Jelajahi <em>Kebun Digital</em> Kami</h2>
+      <p class="section-sub">Dari anggrek liar hingga bunga ornament pesisir — setiap entri menyimpan karakter botani, habitat, dan kisah budayanya. Klik kartu untuk membuka halaman detail.</p>
+    </div>
+
+    <div class="gallery-controls reveal">
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">Semua</button>
+        <button class="chip" data-filter="endemik">Endemik</button>
+        <button class="chip" data-filter="ornamental">Hiasan</button>
+        <button class="chip" data-filter="tradisional">Tradisional</button>
+        <button class="chip" data-filter="liar">Liar</button>
+        <button class="chip" data-filter="aroma">Beraroma</button>
+      </div>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="searchInput" placeholder="Cari bunga atau nama ilmiah...">
+      </div>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- ============ FEATURED ============ -->
+<section class="featured section" id="unggulan">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:36px">
+      <span class="eyebrow">Bunga Unggulan</span>
+      <h2 class="section-title">Bunga <em>Lotus</em> Sulsel</h2>
+      <p class="section-sub">Simbol kesucian yang mekar di rawa-rawa pesisir dan kolam tradisional Sulawesi Selatan.</p>
+    </div>
+    <div class="featured-card reveal">
+      <div class="featured-art">
+        <!-- Lotus SVG -->
+        <svg viewBox="0 0 300 300" fill="none">
+          <g stroke="#1F5132" stroke-width="1.8">
+            <ellipse cx="150" cy="240" rx="120" ry="18" fill="#3FB6A8" fill-opacity=".25"/>
+            <ellipse cx="110" cy="245" rx="40" ry="10" fill="#9CCB6E" fill-opacity=".4"/>
+            <ellipse cx="190" cy="245" rx="40" ry="10" fill="#9CCB6E" fill-opacity=".4"/>
+          </g>
+          <g transform="translate(150 150)" stroke="#1F5132" stroke-width="1.6">
+            <g fill="#F8B6CE" fill-opacity=".85">
+              <path d="M0 -90 C -18 -60, -18 -20, 0 0 C 18 -20, 18 -60, 0 -90z"/>
+              <path d="M0 -90 C -18 -60, -18 -20, 0 0 C 18 -20, 18 -60, 0 -90z" transform="rotate(40)"/>
+              <path d="M0 -90 C -18 -60, -18 -20, 0 0 C 18 -20, 18 -60, 0 -90z" transform="rotate(80)"/>
+              <path d="M0 -90 C -18 -60, -18 -20, 0 0 C 18 -20, 18 -60, 0 -90z" transform="rotate(120)"/>
+              <path d="M0 -90 C -18 -60, -18 -20, 0 0 C 18 -20, 18 -60, 0 -90z" transform="rotate(160)"/>
+              <path d="M0 -90 C -18 -60, -18 -20, 0 0 C 18 -20, 18 -60, 0 -90z" transform="rotate(200)"/>
+              <path d="M0 -90 C -18 -60, -18 -20, 0 0 C 18 -20, 18 -60, 0 -90z" transform="rotate(240)"/>
+              <path d="M0 -90 C -18 -60, -18 -20, 0 0 C 18 -20, 18 -60, 0 -90z" transform="rotate(280)"/>
+              <path d="M0 -90 C -18 -60, -18 -20, 0 0 C 18 -20, 18 -60, 0 -90z" transform="rotate(320)"/>
+            </g>
+            <g fill="#E63E7A" fill-opacity=".7">
+              <path d="M0 -70 C -12 -50, -12 -18, 0 0 C 12 -18, 12 -50, 0 -70z" transform="rotate(20)"/>
+              <path d="M0 -70 C -12 -50, -12 -18, 0 0 C 12 -18, 12 -50, 0 -70z" transform="rotate(100)"/>
+              <path d="M0 -70 C -12 -50, -12 -18, 0 0 C 12 -18, 12 -50, 0 -70z" transform="rotate(180)"/>
+              <path d="M0 -70 C -12 -50, -12 -18, 0 0 C 12 -18, 12 -50, 0 -70z" transform="rotate(260)"/>
+              <path d="M0 -70 C -12 -50, -12 -18, 0 0 C 12 -18, 12 -50, 0 -70z" transform="rotate(340)"/>
+            </g>
+            <circle cx="0" cy="0" r="16" fill="#F7C325"/>
+            <g fill="#F2731C"><circle cx="0" cy="-8" r="2.5"/><circle cx="7" cy="-3" r="2.5"/><circle cx="5" cy="6" r="2.5"/><circle cx="-5" cy="6" r="2.5"/><circle cx="-7" cy="-3" r="2.5"/></g>
+          </g>
+        </svg>
+      </div>
+      <div class="featured-info">
+        <h3>Teratai Sulsel</h3>
+        <div class="latin">Nelumbo nucifera</div>
+        <p>Bunga teratai tumbuh subur di kolam-kolam tradisional dan rawa pesisir Sulawesi Selatan. Akarnya menjangkar di dasar perairan dangkal, sementara bunganya menjulang di atas permukaan air — simbol kesucian yang mekar dari lumpur. Di Makassar, teratai kerap menghias taman rumah dan menjadi motif batik pesisir.</p>
+        <div class="featured-attrs">
+          <div class="attr"><div class="k">Keluarga</div><div class="v">Nelumbonaceae</div></div>
+          <div class="attr"><div class="k">Habitat</div><div class="v">Rawa & kolam dangkal</div></div>
+          <div class="attr"><div class="k">Warna</div><div class="v">Pink, putih</div></div>
+          <div class="attr"><div class="k">Mekar</div><div class="v">Sepanjang tahun</div></div>
+        </div>
+        <a href="#galeri" class="btn btn-primary" style="margin-top:8px">Lihat di Galeri</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CULTURAL ============ -->
+<section class="cultural section" id="budaya">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="eyebrow">Signifikansi Budaya</span>
+      <h2 class="section-title">Bunga dalam <em>Kehidupan</em> Sulsel</h2>
+      <p class="section-sub">Bagi masyarakat Sulawesi Selatan, bunga bukan sekadar tanaman. Ia adalah bahasa doa, hiasan ritual, obat tradisional, dan identitas estetika yang diwariskan turun-temurun.</p>
+    </div>
+    <div class="cultural-grid">
+      <div class="culture-card reveal">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#E63E7A" stroke-width="1.8"><path d="M12 2v6M12 16v6M2 12h6M16 12h6"/><circle cx="12" cy="12" r="4"/></svg>
+        </div>
+        <h4>Ritual & Doa</h4>
+        <p>Bunga seperti melati, kenanga, dan mawar dipakai dalam ritual adat, upacara tolak bala, dan hiasan sesaji. Aromanya dipercaya mengantar doa dan menyucikan ruang.</p>
+        <svg class="deco" viewBox="0 0 100 100" fill="none"><path d="M50 10c8 12 18 18 0 30-18-12-8-18 0-30z" stroke="#1F5132" stroke-width="2" fill="#E63E7A"/></svg>
+      </div>
+      <div class="culture-card reveal">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F2731C" stroke-width="1.8"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg>
+        </div>
+        <h4>Motif Batik Pesisir</h4>
+        <p>Bunga-bunga lokal menjadi sumber motif batik pesisir Makassar dan sekitarnya: teratai, kenanga, dan melati ditransformasikan menjadi ornamen simetris yang penuh makna.</p>
+        <svg class="deco" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="20" stroke="#1F5132" stroke-width="2" fill="#F2731C"/></svg>
+      </div>
+      <div class="culture-card reveal">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#3E8E5E" stroke-width="1.8"><path d="M11 2v6M11 22a9 9 0 0 0 9-9V8a6 6 0 0 0-6-6h-3z"/><path d="M11 13a4 4 0 0 0 4 4"/></svg>
+        </div>
+        <h4>Obat Tradisional</h4>
+        <p>Bunga dan daunnya digunakan dalam jamu khas Sulsel — dari bunga rosella untuk tekanan darah hingga daun sirih untuk kesehatan mulut. Pengetahuan etnobotani ini terus dijaga.</p>
+        <svg class="deco" viewBox="0 0 100 100" fill="none"><path d="M20 50c10-15 50-15 60 0-10 15-50 15-60 0z" stroke="#1F5132" stroke-width="2" fill="#3E8E5E"/></svg>
+      </div>
+      <div class="culture-card reveal">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#3FB6A8" stroke-width="1.8"><path d="M12 2 2 22h20z"/><circle cx="12" cy="15" r="3"/></svg>
+        </div>
+        <h4>Estetika & Identitas</h4>
+        <p>Bunga menghias tenun sutra Bugis, ukiran ornamen rumah panggung, hingga hiasan kepala pengantin. Ia menjadi penanda identitas pesisir yang hangat, berwarna, dan elegan.</p>
+        <svg class="deco" viewBox="0 0 100 100" fill="none"><path d="M50 20l30 30-30 30-30-30z" stroke="#1F5132" stroke-width="2" fill="#3FB6A8"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATIONAL ============ -->
+<section class="section" id="edukasi" style="background:linear-gradient(180deg,var(--cream),var(--ivory))">
+  <div class="container">
+    <div class="edu-grid">
+      <div class="reveal">
+        <span class="eyebrow">Pusat Edukasi</span>
+        <h2 class="section-title">Belajar Botani, <em>Memahami</em> Alam</h2>
+        <p class="section-sub">Bungata dirancang sebagai sumber belajar bagi pelajar, mahasiswa, dan peneliti. Setiap entri menyediakan data botani terstruktur yang dapat dijelajahi secara mandiri.</p>
+        <ul class="edu-list">
+          <li><div class="num">1</div><div class="txt"><strong>Taksonomi Lengkap</strong><span>Kerajaan hingga spesies, dengan nama ilmiah dan sinonim lokal.</span></div></li>
+          <li><div class="num">2</div><div class="txt"><strong>Habitat & Penyebaran</strong><span>Peta sebaran geografis di Sulawesi Selatan dan kondisi tumbuh optimal.</span></div></li>
+          <li><div class="num">3</div><div class="txt"><strong>Karakter Botani</strong><span>Morfologi bunga, daun, batang, dan musim berbunga.</span></div></li>
+          <li><div class="num">4</div><div class="txt"><strong>Penggunaan Tradisional</strong><span>Etnobotani dan peran dalam adat istiadat Sulsel.</span></div></li>
+          <li><div class="num">5</div><div class="txt"><strong>Status Konservasi</strong><span>Informasi kelangkaan dan upaya pelestarian.</span></div></li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <div class="map-card">
+          <span class="eyebrow" style="margin-bottom:12px">Penyebaran</span>
+          <h3 style="font-family:var(--serif);color:var(--navy);font-size:1.3rem;margin-bottom:14px">Sulawesi Selatan</h3>
+          <!-- Stylized Sulawesi island -->
+          <svg viewBox="0 0 340 280" fill="none">
+            <g stroke="#1F5132" stroke-width="1.8" fill="#9CCB6E" fill-opacity=".55">
+              <path d="M40 120 C 30 100, 60 80, 90 90 C 110 70, 140 75, 150 95 C 170 85, 200 90, 200 110 C 230 100, 260 115, 250 140 C 270 150, 280 175, 260 190 C 240 200, 215 195, 200 180 C 180 195, 150 200, 140 180 C 120 190, 95 185, 90 165 C 65 170, 45 150, 40 120z"/>
+              <path d="M200 110 C 220 130, 240 145, 260 140" fill="none"/>
+              <path d="M150 95 C 160 110, 170 120, 180 115" fill="none"/>
+            </g>
+            <!-- pins -->
+            <g>
+              <circle cx="120" cy="130" r="6" fill="#E63E7A"/>
+              <circle cx="120" cy="130" r="11" fill="none" stroke="#E63E7A" stroke-opacity=".4" stroke-width="2"/>
+              <circle cx="170" cy="150" r="5" fill="#F2731C"/>
+              <circle cx="220" cy="155" r="5" fill="#3FB6A8"/>
+              <circle cx="200" cy="180" r="5" fill="#F7C325"/>
+            </g>
+          </svg>
+          <div class="map-pin" style="top:48%;left:32%"><span class="d"></span>Makassar</div>
+          <div style="margin-top:18px;font-size:.82rem;color:var(--green-dark);opacity:.8">Titik pengamatan flora di Sulawesi Selatan</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE BANNER ============ -->
+<section class="section">
+  <div class="container">
+    <div class="quote-banner reveal">
+      <svg class="deco l" viewBox="0 0 200 200" fill="none"><g stroke="#F7C325" stroke-width="2"><path d="M100 30c15 22 28 33 0 55-28-22-15-33 0-55z" fill="#F7C325"/><path d="M100 85v80"/><circle cx="100" cy="30" r="5"/></g></svg>
+      <svg class="deco r" viewBox="0 0 200 200" fill="none"><g stroke="#E63E7A" stroke-width="2"><circle cx="100" cy="100" r="35" fill="#E63E7A"/><circle cx="100" cy="100" r="18" fill="#1B2A4E"/></g></svg>
+      <blockquote>"Setiap bunga adalah doa yang mekar — sebuah surat kecil dari tanah Sulawesi kepada langit."</blockquote>
+      <cite>— Filosofi Bungata, Bunga Kita</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <svg class="deco-vine" viewBox="0 0 1200 60" preserveAspectRatio="none" fill="none">
+    <g stroke="#F7C325" stroke-width="1.5">
+      <path d="M0 30 Q 100 10, 200 30 T 400 30 T 600 30 T 800 30 T 1000 30 T 1200 30"/>
+      <g fill="#E63E7A"><circle cx="100" cy="22" r="4"/><circle cx="300" cy="22" r="4"/><circle cx="500" cy="22" r="4"/><circle cx="700" cy="22" r="4"/><circle cx="900" cy="22" r="4"/><circle cx="1100" cy="22" r="4"/></g>
+    </g>
+  </svg>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 44 44" fill="none">
+            <circle cx="22" cy="22" r="20" fill="#F7C325"/>
+            <g stroke="#1B2A4E" stroke-width="1.6" fill="none">
+              <path d="M22 8c3 5 6 7 0 13-6-6-3-8 0-13z" fill="#E63E7A"/>
+              <path d="M22 36c-3-5-6-7 0-13 6 6 3 8 0 13z" fill="#F2731C"/>
+              <circle cx="22" cy="22" r="3" fill="#1B2A4E"/>
+            </g>
+          </svg>
+          <span class="brand-text"><span class="brand-name">Bungata</span><span class="brand-tag" style="color:var(--yellow-soft)">Bunga Kita</span></span>
+        </div>
+        <p>Galeri botani digital yang merayakan kekayaan bunga dan tanaman khas Kota Makassar serta Sulawesi Selatan.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+          <a href="#" aria-label="Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-7-7-12a7 7 0 0 1 14 0c0 5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Jelajah</h5>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#galeri">Galeri Bunga</a></li>
+          <li><a href="#unggulan">Bunga Unggulan</a></li>
+          <li><a href="#edukasi">Pusat Edukasi</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Tentang</h5>
+        <ul>
+          <li><a href="#tentang">Cerita Kami</a></li>
+          <li><a href="#budaya">Signifikansi Budaya</a></li>
+          <li><a href="#">Tim Bungata</a></li>
+          <li><a href="#">Kolaborasi</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Kontak</h5>
+        <ul>
+          <li><a href="#">Makassar, Sulsel</a></li>
+          <li><a href="#">halo@bungata.id</a></li>
+          <li><a href="#">+62 411 000 000</a></li>
+          <li><a href="#">Newsletter Bulanan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Bungata — Bunga Kita. Dibuat dengan cinta untuk Sulawesi Selatan.</div>
+      <div>Galeri Botani Digital · Edisi Pesisir</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MODAL ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modalClose" aria-label="Tutup">×</button>
+    <div class="modal-top">
+      <div class="modal-art" id="modalArt"></div>
+      <div class="modal-info" id="modalInfo"></div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- Scripts (order matters: svg → data → main) -->
+<script src="assets/js/svg.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
